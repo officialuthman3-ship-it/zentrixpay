@@ -2,7 +2,7 @@
   "name": "@zentrixpay/mcp",
   "version": "1.0.0",
   "type": "module",
-  "description": "MCP server for ZentrixPay — find, call and sell pay-per-call APIs from AI agents",
+  "description": "MCP server for ZentrixPay \u2014 find, call and sell pay-per-call APIs from AI agents",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -30,8 +30,8 @@
     "provenance.json"
   ],
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
-    "dev": "tsx src/index.ts",
+    "build": "node init && tsc -p tsconfig.build.json",
+    "dev": "node init && tsx src/index.ts",
     "generate-fixtures": "tsx scripts/generate-fixtures.ts",
     "generate-tool-docs": "tsx scripts/generate-tool-docs.ts",
     "generate-env-reference": "tsx scripts/generate-env-reference.ts",
