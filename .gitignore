@@ -15,8 +15,6 @@ web/stats.html
 .pnpm-store/
 
 # Secrets — never commit real env files (only .env.example is tracked)
-.env
-.env.local
 .env.*.local
 
 # Stellar CLI local identities (contain secret keys)
@@ -52,3 +50,4 @@ packages/registry-client/vitest.config.d.ts.map
 
 # Scratch / manual test files
 test-api.txt
+config.bat

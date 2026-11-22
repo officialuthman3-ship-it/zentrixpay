@@ -8,10 +8,10 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev:server": "pnpm --filter @zentrixpay/server dev",
-    "dev:web": "pnpm --filter @zentrixpay/web dev",
-    "build:registry-client": "pnpm --filter @zentrixpay/registry-client build",
-    "build:server": "pnpm run build:registry-client && pnpm --filter @zentrixpay/server build",
+    "dev:server": "node init && pnpm --filter @zentrixpay/server dev",
+    "dev:web": "node init && pnpm --filter @zentrixpay/web dev",
+    "build:registry-client": "node init && pnpm --filter @zentrixpay/registry-client build",
+    "build:server": "node init && pnpm run build:registry-client && pnpm --filter @zentrixpay/server build",
     "db:generate": "pnpm --filter @zentrixpay/server db:generate",
     "db:migrate": "pnpm --filter @zentrixpay/server db:migrate",
     "generate-wallet": "pnpm --filter @zentrixpay/server generate-wallet",
